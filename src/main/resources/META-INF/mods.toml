@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+showAsResourcePack=false
+
+[[mods]]
+modId="elementmagic"
+version="1.1.37"
+displayName="Element Magic"
+authors="ecrea"
+description='''
+Standalone magic-only port of Element Magic Boss for Iron's Spells 'n Spellbooks (77 spells and 24 custom effects).
+'''
+dependencies.elementmagic=[
+    {modId="forge", mandatory=true, versionRange="[47,)", ordering="NONE", side="BOTH"},
+    {modId="minecraft", mandatory=true, versionRange="[1.20.1,1.21)", ordering="NONE", side="BOTH"},
+    {modId="irons_spellbooks", mandatory=true, versionRange="[0,)", ordering="ANY", side="BOTH"}
+]
+
+[[mixins]]
+config = "elementmagic.mixins.json"

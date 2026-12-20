@@ -1,0 +1,1698 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.asteria.f01_serene": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.asteria.f02_chant": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F02_Chant": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f03_joy": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F03_Joy": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f04_wink": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F04_Wink": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f05_blush": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F05_Blush": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f06_focus": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F06_Focus": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f07_fury": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F07_Fury": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f08_pout": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F08_Pout": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f09_amazed": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F09_Amazed": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f10_panic": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F10_Panic": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f11_tears": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F11_Tears": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f12_sobbing": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F12_Sobbing": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f13_sleep": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F13_Sleep": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f14_drowsy": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F14_Drowsy": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f15_smug": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F15_Smug": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f16_suspicion": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F16_Suspicion": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f17_stars": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F17_Stars": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f18_love": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F18_Love": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f19_dizzy": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F19_Dizzy": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f20_stunned": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F20_Stunned": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f21_glee": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F21_Glee": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f22_cat": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F22_Cat": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f23_ouch": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F23_Ouch": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f24_sigh": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F24_Sigh": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f25_right": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F25_Right": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f26_left": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F26_Left": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f27_silence": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F27_Silence": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f28_blink": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F28_Blink": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f29_spell": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F29_Spell": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f30_night": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F30_Night": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f31_kiss": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F31_Kiss": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.f32_peace": {
+      "loop": true,
+      "animation_length": 1,
+      "bones": {
+        "F01_Serene": {
+          "position": [
+            0,
+            0,
+            0.4
+          ]
+        },
+        "F32_Peace": {
+          "position": [
+            0,
+            0,
+            -0.4
+          ]
+        }
+      }
+    },
+    "animation.asteria.idle": {
+      "loop": true,
+      "animation_length": 2.4,
+      "bones": {
+        "Body": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              0,
+              0.45,
+              0
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              1.5,
+              0,
+              0
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "Head": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              -2.0,
+              0,
+              1.5
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              -3.0,
+              0,
+              -2.5
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "LeftArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              3.0,
+              0,
+              2.5
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "Mantle": {
+          "rotation": {
+            "0.0": [
+              3.0,
+              0,
+              0
+            ],
+            "1.2": [
+              9.0,
+              0,
+              0
+            ],
+            "2.4": [
+              3.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Wind_R": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              0,
+              0,
+              -4.0
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "Wind_L": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              0,
+              0,
+              4.0
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "Grimoire": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.6": [
+              0,
+              1.4,
+              -0.5
+            ],
+            "1.2": [
+              0,
+              2.2,
+              0
+            ],
+            "1.8": [
+              0,
+              1.0,
+              0.5
+            ],
+            "2.4": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "1.2": [
+              6.0,
+              180.0,
+              4.0
+            ],
+            "2.4": [
+              0,
+              360.0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.asteria.walk": {
+      "loop": true,
+      "animation_length": 0.8,
+      "bones": {
+        "Body": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.2": [
+              0,
+              0.6,
+              0
+            ],
+            "0.4": [
+              0,
+              0,
+              0
+            ],
+            "0.6": [
+              0,
+              0.6,
+              0
+            ],
+            "0.8": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              4.0,
+              0,
+              0
+            ],
+            "0.4": [
+              6.0,
+              0,
+              0
+            ],
+            "0.8": [
+              4.0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightLeg": {
+          "rotation": {
+            "0.0": [
+              -22.0,
+              0,
+              0
+            ],
+            "0.4": [
+              22.0,
+              0,
+              0
+            ],
+            "0.8": [
+              -22.0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightKnee": {
+          "rotation": {
+            "0.0": [
+              8.0,
+              0,
+              0
+            ],
+            "0.2": [
+              22.0,
+              0,
+              0
+            ],
+            "0.4": [
+              4.0,
+              0,
+              0
+            ],
+            "0.8": [
+              8.0,
+              0,
+              0
+            ]
+          }
+        },
+        "LeftLeg": {
+          "rotation": {
+            "0.0": [
+              22.0,
+              0,
+              0
+            ],
+            "0.4": [
+              -22.0,
+              0,
+              0
+            ],
+            "0.8": [
+              22.0,
+              0,
+              0
+            ]
+          }
+        },
+        "LeftKnee": {
+          "rotation": {
+            "0.0": [
+              4.0,
+              0,
+              0
+            ],
+            "0.4": [
+              8.0,
+              0,
+              0
+            ],
+            "0.6": [
+              22.0,
+              0,
+              0
+            ],
+            "0.8": [
+              4.0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightArm": {
+          "rotation": {
+            "0.0": [
+              10.0,
+              0,
+              -4.0
+            ],
+            "0.4": [
+              -10.0,
+              0,
+              -4.0
+            ],
+            "0.8": [
+              10.0,
+              0,
+              -4.0
+            ]
+          }
+        },
+        "LeftArm": {
+          "rotation": {
+            "0.0": [
+              -14.0,
+              0,
+              4.0
+            ],
+            "0.4": [
+              14.0,
+              0,
+              4.0
+            ],
+            "0.8": [
+              -14.0,
+              0,
+              4.0
+            ]
+          }
+        },
+        "Mantle": {
+          "rotation": {
+            "0.0": [
+              14.0,
+              0,
+              0
+            ],
+            "0.4": [
+              22.0,
+              0,
+              0
+            ],
+            "0.8": [
+              14.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Skirt_1": {
+          "rotation": {
+            "0.0": [
+              6.0,
+              0,
+              0
+            ],
+            "0.4": [
+              10.0,
+              0,
+              0
+            ],
+            "0.8": [
+              6.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Skirt_5": {
+          "rotation": {
+            "0.0": [
+              8.0,
+              0,
+              0
+            ],
+            "0.4": [
+              14.0,
+              0,
+              0
+            ],
+            "0.8": [
+              8.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Grimoire": {
+          "position": {
+            "0.0": [
+              0,
+              1.2,
+              0
+            ],
+            "0.4": [
+              0,
+              2.4,
+              -1.0
+            ],
+            "0.8": [
+              0,
+              1.2,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.8": [
+              0,
+              360.0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.asteria.cast_long": {
+      "loop": true,
+      "animation_length": 1.2,
+      "bones": {
+        "Body": {
+          "position": {
+            "0.0": [
+              0,
+              1.6,
+              0
+            ],
+            "0.6": [
+              0,
+              2.8,
+              0
+            ],
+            "1.2": [
+              0,
+              1.6,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              -5.0,
+              0,
+              0
+            ],
+            "0.6": [
+              -8.0,
+              0,
+              0
+            ],
+            "1.2": [
+              -5.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Head": {
+          "rotation": {
+            "0.0": [
+              -6.0,
+              0,
+              0
+            ],
+            "0.6": [
+              -10.0,
+              0,
+              0
+            ],
+            "1.2": [
+              -6.0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightArm": {
+          "rotation": {
+            "0.0": [
+              -78.0,
+              12.0,
+              -14.0
+            ],
+            "0.6": [
+              -88.0,
+              16.0,
+              -18.0
+            ],
+            "1.2": [
+              -78.0,
+              12.0,
+              -14.0
+            ]
+          }
+        },
+        "RightForeArm": {
+          "rotation": {
+            "0.0": [
+              -18.0,
+              0,
+              0
+            ],
+            "0.6": [
+              -26.0,
+              0,
+              0
+            ],
+            "1.2": [
+              -18.0,
+              0,
+              0
+            ]
+          }
+        },
+        "AstralStaff": {
+          "rotation": {
+            "0.0": [
+              8.0,
+              0,
+              0
+            ],
+            "0.6": [
+              16.0,
+              12.0,
+              0
+            ],
+            "1.2": [
+              8.0,
+              0,
+              0
+            ]
+          }
+        },
+        "LeftArm": {
+          "rotation": {
+            "0.0": [
+              -68.0,
+              -18.0,
+              16.0
+            ],
+            "0.6": [
+              -76.0,
+              -24.0,
+              22.0
+            ],
+            "1.2": [
+              -68.0,
+              -18.0,
+              16.0
+            ]
+          }
+        },
+        "LeftForeArm": {
+          "rotation": {
+            "0.0": [
+              -14.0,
+              10.0,
+              0
+            ],
+            "0.6": [
+              -22.0,
+              14.0,
+              0
+            ],
+            "1.2": [
+              -14.0,
+              10.0,
+              0
+            ]
+          }
+        },
+        "Mantle": {
+          "rotation": {
+            "0.0": [
+              22.0,
+              0,
+              0
+            ],
+            "0.6": [
+              34.0,
+              0,
+              0
+            ],
+            "1.2": [
+              22.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Wind_R": {
+          "rotation": {
+            "0.0": [
+              8.0,
+              0,
+              -12.0
+            ],
+            "0.6": [
+              14.0,
+              0,
+              -20.0
+            ],
+            "1.2": [
+              8.0,
+              0,
+              -12.0
+            ]
+          }
+        },
+        "Wind_L": {
+          "rotation": {
+            "0.0": [
+              8.0,
+              0,
+              12.0
+            ],
+            "0.6": [
+              14.0,
+              0,
+              20.0
+            ],
+            "1.2": [
+              8.0,
+              0,
+              12.0
+            ]
+          }
+        },
+        "Grimoire": {
+          "position": {
+            "0.0": [
+              -6.0,
+              5.5,
+              -7.0
+            ],
+            "0.6": [
+              -6.0,
+              7.5,
+              -8.5
+            ],
+            "1.2": [
+              -6.0,
+              5.5,
+              -7.0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              18.0,
+              0,
+              0
+            ],
+            "0.6": [
+              24.0,
+              180.0,
+              0
+            ],
+            "1.2": [
+              18.0,
+              360.0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.asteria.cast_instant": {
+      "loop": false,
+      "animation_length": 0.55,
+      "bones": {
+        "Body": {
+          "rotation": {
+            "0.0": [
+              -10.0,
+              -10.0,
+              0
+            ],
+            "0.18": [
+              12.0,
+              14.0,
+              0
+            ],
+            "0.55": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightArm": {
+          "rotation": {
+            "0.0": [
+              -115.0,
+              15.0,
+              -18.0
+            ],
+            "0.18": [
+              -32.0,
+              -16.0,
+              8.0
+            ],
+            "0.55": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightForeArm": {
+          "rotation": {
+            "0.0": [
+              -24.0,
+              0,
+              0
+            ],
+            "0.18": [
+              10.0,
+              0,
+              0
+            ],
+            "0.55": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "AstralStaff": {
+          "rotation": {
+            "0.0": [
+              -15.0,
+              0,
+              0
+            ],
+            "0.18": [
+              35.0,
+              0,
+              0
+            ],
+            "0.55": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "LeftArm": {
+          "rotation": {
+            "0.0": [
+              -55.0,
+              -20.0,
+              18.0
+            ],
+            "0.18": [
+              -82.0,
+              12.0,
+              12.0
+            ],
+            "0.55": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "Mantle": {
+          "rotation": {
+            "0.0": [
+              18.0,
+              0,
+              0
+            ],
+            "0.18": [
+              38.0,
+              0,
+              0
+            ],
+            "0.55": [
+              4.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Grimoire": {
+          "position": {
+            "0.0": [
+              -4.0,
+              4.0,
+              -5.0
+            ],
+            "0.18": [
+              -2.0,
+              6.5,
+              -10.0
+            ],
+            "0.55": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              10.0,
+              0,
+              0
+            ],
+            "0.18": [
+              30.0,
+              220.0,
+              0
+            ],
+            "0.55": [
+              0,
+              360.0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.asteria.phase_shift": {
+      "loop": false,
+      "animation_length": 1.6,
+      "bones": {
+        "Body": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.5": [
+              0,
+              6.0,
+              0
+            ],
+            "1.1": [
+              0,
+              7.0,
+              0
+            ],
+            "1.6": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.5": [
+              -14.0,
+              0,
+              0
+            ],
+            "1.1": [
+              -16.0,
+              0,
+              0
+            ],
+            "1.6": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "Head": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.5": [
+              -20.0,
+              0,
+              0
+            ],
+            "1.1": [
+              -22.0,
+              0,
+              0
+            ],
+            "1.6": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "RightArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.4": [
+              -40.0,
+              0,
+              -75.0
+            ],
+            "1.1": [
+              -55.0,
+              0,
+              -90.0
+            ],
+            "1.6": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "LeftArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.4": [
+              -40.0,
+              0,
+              75.0
+            ],
+            "1.1": [
+              -55.0,
+              0,
+              90.0
+            ],
+            "1.6": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "Mantle": {
+          "rotation": {
+            "0.0": [
+              4.0,
+              0,
+              0
+            ],
+            "0.6": [
+              48.0,
+              0,
+              0
+            ],
+            "1.2": [
+              42.0,
+              0,
+              0
+            ],
+            "1.6": [
+              4.0,
+              0,
+              0
+            ]
+          }
+        },
+        "Grimoire": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.6": [
+              -8.0,
+              10.0,
+              -8.0
+            ],
+            "1.2": [
+              -8.0,
+              11.0,
+              -8.0
+            ],
+            "1.6": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.8": [
+              20.0,
+              360.0,
+              0
+            ],
+            "1.6": [
+              0,
+              720.0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

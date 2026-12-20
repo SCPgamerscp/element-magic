@@ -1,0 +1,74 @@
+{
+  "abyss_blast_only_charge": {
+    "subtitle": "subtitles.elementmagic.abyss_blast_charge",
+    "sounds": [
+      {
+        "name": "elementmagic:entity/abyss_blast_only_charge"
+      }
+    ]
+  },
+  "abyss_blast_only_shoot": {
+    "subtitle": "subtitles.elementmagic.abyss_blast_shoot",
+    "sounds": [
+      {
+        "name": "elementmagic:entity/abyss_blast_only_shoot"
+      }
+    ]
+  },
+  "truck_summon": {
+    "subtitle": "subtitles.elementmagic.truck_summon",
+    "sounds": [
+      {
+        "name": "elementmagic:entity/truck_summon"
+      }
+    ]
+  },
+  "truck_horn": {
+    "subtitle": "subtitles.elementmagic.truck_horn",
+    "sounds": [
+      {
+        "name": "elementmagic:entity/truck_horn"
+      }
+    ]
+  },
+  "truck_impact": {
+    "subtitle": "subtitles.elementmagic.truck_impact",
+    "sounds": [
+      {
+        "name": "elementmagic:entity/truck_impact"
+      }
+    ]
+  },
+  "hell_domain_cast": {
+    "subtitle": "subtitles.elementmagic.hell_domain_cast",
+    "sounds": [
+      {
+        "name": "elementmagic:entity/hell_domain_cast"
+      }
+    ]
+  },
+  "hell_domain_expand": {
+    "subtitle": "subtitles.elementmagic.hell_domain_expand",
+    "sounds": [
+      {
+        "name": "elementmagic:entity/hell_domain_expand"
+      }
+    ]
+  },
+  "asteria_boss_bgm": {
+    "sounds": [
+      {
+        "name": "elementmagic:music/asteria_boss_bgm",
+        "stream": true
+      }
+    ]
+  },
+  "apprentice_witch_bgm": {
+    "sounds": [
+      {
+        "name": "elementmagic:music/apprentice_witch_bgm",
+        "stream": true
+      }
+    ]
+  }
+}

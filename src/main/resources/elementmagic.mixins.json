@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ecrea.elementmagic.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "elementmagic.refmap.json",
+  "mixins": [
+    "PlayerMixin",
+    "CreeperHeadProjectileMixin",
+    "SpiderMixin",
+    "WitherBossMixin",
+    "EnderDragonMixin",
+    "RangedAttributeMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
