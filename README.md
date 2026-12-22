@@ -1,13 +1,13 @@
 # Element Magic
 
-> **Language / 言語:** **日本語** | [English](https://www.google.com/search?q=README_en.md)
+> **Language / 言語:** **日本語** | [English](README_en.md)
 
-[](#動作環境)
-[](#動作環境)
-[](#)
-[](#ライセンス)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A?logo=minecraft&logoColor=white)](#動作環境)
+[![Forge](https://img.shields.io/badge/Forge-47.2.0+-2C3E50)](#動作環境)
+[![Version](https://img.shields.io/badge/Version-1.1.38-8E44AD)](#)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey)](#ライセンス)
 
-**Element Magic** は、Minecraft Forge 1.20.1 向け魔法MOD **[Iron's Spells 'n Spellbooks](https://www.google.com/search?q=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Firons-spells-n-spellbooks)** の大型アドオンMODです。  
+**Element Magic** は、Minecraft Forge 1.20.1 向け魔法MOD **[Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks)** の大型アドオンMODです。  
 **92種類のオリジナル魔法**、**29種類のカスタムエフェクト**、**3種類のオリジナルエンチャント**、そして専用BGM・表情変化・複数フェーズを備えた**2体のオリジナル魔女ボス**を追加します。
 
 ---
@@ -29,7 +29,7 @@
 | **Minecraft** | `1.20.1` |
 | **Mod Loader** | Minecraft Forge `47.2.0` 以上（`[47,)`） |
 | **Java** | Java 17 |
-| **必須前提MOD** | [Iron's Spells 'n Spellbooks](https://www.google.com/search?q=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Firons-spells-n-spellbooks)（およびその前提MOD：GeckoLib 4, Curios API, Caelus API, PlayerAnimator） |
+| **必須前提MOD** | [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks)（およびその前提MOD：GeckoLib 4, Curios API, Caelus API, PlayerAnimator） |
 
 ---
 
@@ -37,7 +37,7 @@
 
 1. Minecraft `1.20.1` に Forge（`47.2.0` 以上）を導入します。
 2. **Iron's Spells 'n Spellbooks** とその前提MODを `mods` フォルダに入れます。
-3. 配布アーカイブ（`elementmagic-x.x.x-jar.zip` 等）を解凍し、中の `elementmagic-1.1.37.jar` を `mods` フォルダに配置します。
+3. 配布アーカイブ（`elementmagic-x.x.x-jar.zip` 等）を解凍し、中の `elementmagic-1.1.38.jar` を `mods` フォルダに配置します。
 4. Minecraft を起動して完了です。
 
 ---
@@ -92,8 +92,8 @@ Iron's Spells 'n Spellbooks 本体の魔法を駆使して挑んでくる、見�
 
 ## 追加魔法一覧（全92種）
 
-&lt;details&gt;
-&lt;summary&gt;全92種の魔法リストを開く&lt;/summary&gt;
+<details>
+<summary>全92種の魔法リストを開く</summary>
 
 - **弾幕・東方モチーフ系**: 弾幕ショット / 弾幕ブレス / 弾幕雨 / 弾幕マイスタ / 弾幕起こし / 結界「光と闇の網目」 / 紅符「スカーレットマイスタ」 / 夢想天生 / 夢想封印 / 恋符「マスタースパーク」 / 秘術「忘却の祭儀」 / 夜雀「真夜中のコーラスマスター」 / 反応「妖怪ポリグラフ」 / 魍魎「二重黒死蝶」 / 獄符「スターアンドストライプ」 / 紅い幼き月 / 百破爆花
 - **高火力・広範囲・特殊攻撃系**: 地獄の領域展開 / レールガン / 超大質量ブラックホール / 超電離気体（超プラズマ） / 転生トラック / ザ・ワールド / 使徒光線 / アビスブラスト / 全てをむさぼり食うもの / マジックインパクト / グーゴル斬撃 / 斬撃結界 / ブレイジングスター / サンストーム / ストームバラージ / ブラッドレイン / 飛血刃 / 火の海 / 炎のフライパン / トライデントボム / フロストビーム / アローストーム / 真アローボレー / 毒矢嵐 / アシッドストーム / ポイズンスプラッシュストーム / 真・ブレイズストーム / 真スターフォール / 真チェインライトニング / チェインチェインクリーパー / 多段エルドリッチブラスト / 強化ドラゴンブレス / 強化感電 / スライムブロック / 咲き乱れ
@@ -101,7 +101,7 @@ Iron's Spells 'n Spellbooks 本体の魔法を駆使して挑んでくる、見�
 - **便利・ユーティリティ系**: エンチャント合成 / エンチャント分離 / 巻物強化 / ポーション強化 / 倍化 / 一括破壊ハンマー / 資源探知 / 大空魔法「天候術式」 / 大空魔法「太陽反転術式」 / レアドロップ確定 / 繁殖の祝福 / 松明設置 / グロウストーン設置 / 大天使の翼
 - **ボス召喚系**: アステリア召喚 / 見習いの魔女ルミナ召喚
 
-&lt;/details&gt;
+</details>
 
 ---
 
@@ -130,7 +130,7 @@ Iron's Spells 'n Spellbooks 本体の魔法を駆使して挑んでくる、見�
    # Windows
    gradlew.bat build
    ```
-4. ビルド完了後、`build/libs/elementmagic-1.1.37.jar` が生成されます。
+4. ビルド完了後、`build/libs/elementmagic-1.1.38.jar` が生成されます。
 
 ---
 
@@ -138,4 +138,4 @@ Iron's Spells 'n Spellbooks 本体の魔法を駆使して挑んでくる、見�
 
 - **作者**: ecrea
 - **ライセンス**: All Rights Reserved（`mods.toml` に準拠）
-- **依存・関連**: [Iron's Spells 'n Spellbooks](https://www.google.com/search?q=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Firons-spells-n-spellbooks) / GeckoLib 4 / Minecraft Forge
+- **依存・関連**: [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) / GeckoLib 4 / Minecraft Forge

@@ -542,11 +542,8 @@ public class ApprenticeWitchBossEntity extends AbstractSpellCastingMob {
             return;
         }
 
-        // 1. Drop 10 to 20 random Level 20 Spell Scrolls (from Iron's Spells 'n Spellbooks)
-        List<AbstractSpell> spellPool = getIronsSpellsCombatPool();
-        if (spellPool.isEmpty()) {
-            spellPool = SpellRegistry.getEnabledSpells();
-        }
+        // 1. Drop 10 to 20 random Level 20 Spell Scrolls (from all enabled spells, including Element Magic & Iron's Spells)
+        List<AbstractSpell> spellPool = SpellRegistry.getEnabledSpells();
         if (!spellPool.isEmpty()) {
             int scrollCount = 10 + this.random.nextInt(11); // 10..20
             for (int i = 0; i < scrollCount; i++) {

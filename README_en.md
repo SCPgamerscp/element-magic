@@ -2,12 +2,12 @@
 
 > **Language / 言語:** [日本語](README.md) | **English**
 
-[](#requirements)
-[](#requirements)
-[](#)
-[](#license--credits)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A?logo=minecraft&logoColor=white)](#requirements)
+[![Forge](https://img.shields.io/badge/Forge-47.2.0+-2C3E50)](#requirements)
+[![Version](https://img.shields.io/badge/Version-1.1.38-8E44AD)](#)
+[![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-lightgrey)](#license--credits)
 
-**Element Magic** is a major addon mod for **[Iron's Spells 'n Spellbooks](https://www.google.com/search?q=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Firons-spells-n-spellbooks)** on Minecraft Forge `1.20.1`.  
+**Element Magic** is a major addon mod for **[Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks)** on Minecraft Forge `1.20.1`.  
 It adds **92 original spells**, **29 custom status effects**, **3 custom enchantments**, and **2 multi-phase custom witch bosses** complete with looping boss BGM, custom GeckoLib models, facial expressions, dialogues, titles, summon spells, and advancements.
 
 ---
@@ -29,7 +29,7 @@ It adds **92 original spells**, **29 custom status effects**, **3 custom enchant
 | **Minecraft** | `1.20.1` |
 | **Mod Loader** | Minecraft Forge `47.2.0+` (`[47,)`) |
 | **Java** | Java 17 |
-| **Required Dependency** | [Iron's Spells 'n Spellbooks](https://www.google.com/search?q=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Firons-spells-n-spellbooks) (and its dependencies: GeckoLib 4, Curios API, Caelus API, PlayerAnimator) |
+| **Required Dependency** | [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks) (and its dependencies: GeckoLib 4, Curios API, Caelus API, PlayerAnimator) |
 
 ---
 
@@ -37,7 +37,7 @@ It adds **92 original spells**, **29 custom status effects**, **3 custom enchant
 
 1. Install Minecraft Forge `47.2.0` or newer for Minecraft `1.20.1`.
 2. Place **Iron's Spells 'n Spellbooks** and its required dependencies into your `mods` folder.
-3. Extract the release archive (e.g. `elementmagic-1.1.37-jar.zip`) and copy `elementmagic-1.1.37.jar` into your `mods` folder.
+3. Extract the release archive (e.g. `elementmagic-1.1.38-jar.zip`) and copy `elementmagic-1.1.38.jar` into your `mods` folder.
 4. Launch Minecraft.
 
 ---
@@ -92,8 +92,8 @@ An enthusiastic apprentice witch who challenges players using vanilla Iron's Spe
 
 ## Spells (92 Total)
 
-&lt;details&gt;
-&lt;summary&gt;Expand full list of 92 spells&lt;/summary&gt;
+<details>
+<summary>Expand full list of 92 spells</summary>
 
 - **Danmaku & Touhou-Inspired**: Danmaku Shot, Danmaku Breath, Danmaku Rain, Danmaku Meister, Raise Danmaku, Barrier "Mesh of Light & Darkness", Scarlet Sign "Scarlet Meister", Innate Dream, Fantasy Seal, Love Sign "Master Spark", Secret Arts "Inherited Ritual", Night Sparrow "Midnight Chorus Master", Response "Youkai Polygraph", Barrier "Double Black Death Butterfly", Clownpiece, Crimson Young Moon, Hyahha Bakka
 - **High-Power & Area Combat**: Hell Domain Expansion, Railgun, Hyper Black Hole, Super Ionized Plasma, Reincarnation Truck, The World, Apostle Beam, Abyss Blast, Ultimate Eater, Magic Impact, Googol Slash, Slash Barrier, Blazing Star, Sun Storm, Storm Barrage, Blood Rain, Flying Blood Slash, Sea of Fire, Fire Frying Pan, Trident Bomb, Frost Beam, Arrow Storm, True Arrow Volley, Poison Arrow Storm, Acid Storm, Poison Splash Storm, True Blaze Storm, True Starfall, True Chain Lightning, Chain Chain Creeper, Multi Eldritch Blast, Enhanced Dragon Breath, Enhanced Electrocute, Slime Block, Bloom
@@ -101,7 +101,7 @@ An enthusiastic apprentice witch who challenges players using vanilla Iron's Spe
 - **Utility**: Enchant Synthesis, Enchant Separation, Scroll Empower, Potion Empower, Multiply, Mass Break Hammer, Resource Detection, Great Sky Magic: Weather Formula, Great Sky Magic: Sun Reversal Formula, Rare Drop Guarantee, Breeding Blessing, Torch Placement, Glowstone Placement, Archangel's Wings
 - **Boss Summons**: Summon Asteria, Summon Apprentice Witch Lumina
 
-&lt;/details&gt;
+</details>
 
 ---
 
@@ -130,7 +130,7 @@ Generated at `config/elementmagic-common.toml` on first launch:
    # Windows
    gradlew.bat build
    ```
-4. The compiled mod JAR will be output to `build/libs/elementmagic-1.1.37.jar`.
+4. The compiled mod JAR will be output to `build/libs/elementmagic-1.1.38.jar`.
 
 ---
 
@@ -138,4 +138,4 @@ Generated at `config/elementmagic-common.toml` on first launch:
 
 - **Author**: ecrea
 - **License**: All Rights Reserved (per `mods.toml`)
-- **Dependencies**: [Iron's Spells 'n Spellbooks](https://www.google.com/search?q=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Firons-spells-n-spellbooks), GeckoLib 4, Minecraft Forge
+- **Dependencies**: [Iron's Spells 'n Spellbooks](https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks), GeckoLib 4, Minecraft Forge
